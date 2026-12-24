@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Counter-Strike 职业选手与教练数据库：HLTV 现役/已退役档案、Hall of Fame 与 Major/Big events 补充选手、教练档案、NER0 CT/T 职责、Major 荣誉与 Top20。">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#070a0f">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CS Pro DB">
+  <title>CS Pro DB · Counter-Strike 选手与教练数据库</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f15'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23ff7a1a' stroke-width='3'/%3E%3Cpath d='M32 8v13M32 43v13M8 32h13M43 32h13' stroke='%23ff7a1a' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%2335d6f2'/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M16.5 16.5 21 21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="m12 2.7 2.9 5.9 6.5.94-4.7 4.58 1.11 6.48L12 17.54 6.19 20.6 7.3 14.12 2.6 9.54l6.5-.94L12 2.7Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24">
+      <path d="M7 4h10v4.2a5 5 0 0 1-10 0V4Z" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M7 5H3.5v2.2A3.8 3.8 0 0 0 7.3 11M17 5h3.5v2.2A3.8 3.8 0 0 1 16.7 11M12 13v4M8 21h8M9.5 17h5v4h-5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-medal" viewBox="0 0 24 24">
+      <circle cx="12" cy="14" r="5.3" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="m8 2 2.2 7M16 2l-2.2 7M12 11.5l.9 1.9 2.1.3-1.5 1.46.35 2.06L12 16.25l-1.85.97.35-2.06L9 13.7l2.1-.3.9-1.9Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24">
+      <path d="M20 11a8 8 0 1 0-1.9 6.3M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M12 10.7V17M12 7.4v.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24">
+      <rect x="4" y="4" width="6.2" height="6.2" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <rect x="13.8" y="4" width="6.2" height="6.2" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <rect x="4" y="13.8" width="6.2" height="6.2" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <rect x="13.8" y="13.8" width="6.2" height="6.2" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="i-list" viewBox="0 0 24 24">
+      <path d="M8 6h12M8 12h12M8 18h12M4 6h.1M4 12h.1M4 18h.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-download" viewBox="0 0 24 24">
+      <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-external" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M20 4l-9 9M9 4H4v16h16v-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24">
+      <path d="m14.5 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24">
+      <path d="m9.5 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24">
+      <path d="M4 5h16l-6.2 7.2V19l-3.6 1.5v-8.3L4 5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="CS Pro DB 首页">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-text">
+          <strong>CS PRO DB</strong>
+          <small>Counter-Strike 选手与教练数据库</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <span class="snapshot-pill" id="headerSnapshot">数据快照加载中…</span>
+        <button class="icon-btn text-btn" type="button" id="installBtn" aria-label="安装 CS Pro DB 应用" hidden>
+          <svg><use href="#i-download"></use></svg><span>安装 App</span>
+        </button>
+        <button class="icon-btn text-btn" type="button" id="sourceBtn" aria-label="打开数据来源">
+          <svg><use href="#i-info"></use></svg><span>数据来源</span>
+        </button>
+        <button class="icon-btn text-btn" type="button" id="reloadBtn" aria-label="刷新页面">
+          <svg><use href="#i-refresh"></use></svg><span>刷新</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="page-wrap">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow">COUNTER-STRIKE PLAYER &amp; COACH DATABASE</p>
+        <h1 id="heroTitle">选手与教练，<br><span>一本查清。</span></h1>
+        <p class="hero-desc">以 HLTV 现役/已退役选手、Hall of Fame 与 Major/Big events 补充选手和教练档案为主线，补上 NER0 的 CT / T 职责。有职责数据的完整展示，没有数据的明确标注「暂缺」，不再把少数人的数据当成整个职业圈。</p>
+        <div class="hero-meta">
+          <span><i class="dot orange"></i>搜索与多维筛选</span>
+          <span><i class="dot cyan"></i>HLTV 档案 + 名人堂 / 赛事补充</span>
+          <span><i class="dot gold"></i>教练档案与 Major 荣誉</span>
+          <span><i class="dot orange"></i>NER0 职责完整度标记</span>
+        </div>
+      </div>
+      <div class="hero-stats" id="heroStats" aria-label="数据概览"></div>
+    </section>
+
+    <section class="search-shell" aria-label="搜索与视图切换">
+      <div class="entity-switch" id="entitySwitch" role="tablist" aria-label="数据类型">
+        <button type="button" class="active" data-entity="players" role="tab" aria-selected="true">
+          <span>选手</span><small id="playerTabCount"></small>
+        </button>
+        <button type="button" data-entity="coaches" role="tab" aria-selected="false">
+          <span>教练</span><small id="coachTabCount"></small>
+        </button>
+      </div>
+      <div class="search-box">
+        <svg aria-hidden="true"><use href="#i-search"></use></svg>
+        <input id="searchInput" type="search" placeholder="搜索 ID、姓名、国籍、战队、职责、赛事…" autocomplete="off" spellcheck="false" aria-label="搜索选手">
+        <kbd>/</kbd>
+        <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索" hidden>
+          <svg><use href="#i-close"></use></svg>
+        </button>
+      </div>
+      <div class="search-actions">
+        <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filters">
+          <svg><use href="#i-filter"></use></svg><span>筛选</span><b id="filterBadge" hidden>0</b>
+        </button>
+        <div class="view-switch" role="group" aria-label="结果视图">
+          <button type="button" class="active" data-view="grid" aria-pressed="true"><svg><use href="#i-grid"></use></svg><span>卡片</span></button>
+          <button type="button" data-view="table" aria-pressed="false"><svg><use href="#i-list"></use></svg><span>列表</span></button>
+        </div>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <aside class="filters" id="filters" aria-label="筛选条件">
+        <div class="filters-head">
+          <div>
+            <p class="section-kicker">FILTERS</p>
+            <h2>筛选条件</h2>
+          </div>
+          <button class="text-link" id="resetFilters" type="button">重置</button>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">状态</span>
+          <div class="segmented" id="statusFilter" role="group" aria-label="选手状态"></div>
+        </div>
+
+        <div class="filter-group" id="roleCoverageGroup">
+          <label class="filter-label" for="roleCoverageFilter">职责数据覆盖</label>
+          <div class="select-wrap">
+            <select id="roleCoverageFilter">
+              <option value="">全部选手</option>
+              <option value="covered">有 NER0 职责数据</option>
+              <option value="missing">暂无职责数据</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" id="countryLabel" for="countryFilter">选手国籍</label>
+          <div class="select-wrap">
+            <select id="countryFilter"><option value="">全部国家 / 地区</option></select>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="teamFilter">现役战队</label>
+          <div class="select-wrap">
+            <select id="teamFilter"><option value="">全部现役战队</option></select>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="teamCountryFilter">现役战队国家 / 地区</label>
+          <div class="select-wrap">
+            <select id="teamCountryFilter"><option value="">全部战队归属</option></select>
+          </div>
+        </div>
+
+        <div class="filter-group" id="ctRoleGroup">
+          <span class="filter-label">CT 方职责 <em>防守端</em></span>
+          <div class="role-filter" id="ctRoleFilter" role="group" aria-label="CT 方职责"></div>
+        </div>
+
+        <div class="filter-group" id="tRoleGroup">
+          <span class="filter-label">T 方职责 <em>进攻端</em></span>
+          <div class="role-filter" id="tRoleFilter" role="group" aria-label="T 方职责"></div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">荣誉与身份</span>
+          <div class="check-list" id="honorChecks"></div>
+        </div>
+
+        <div class="filter-note">
+          <svg><use href="#i-info"></use></svg>
+          <p>选手来自 HLTV Active / Retired 档案、Hall of Fame 以及 Majors / Big events 赛事补充名单；职责来自 NER0 Positions Database；教练来自 HLTV 教练档案。数据快照与覆盖口径可在「数据来源」查看。</p>
+        </div>
+      </aside>
+
+      <section class="results" aria-labelledby="resultsTitle">
+        <div class="results-head">
+          <div class="results-title">
+            <p class="section-kicker">ROSTER</p>
+            <h2 id="resultsTitle">选手名单</h2>
+            <p class="result-count"><b id="resultCount">0</b> <span id="resultUnit">位选手</span> <span id="resultSummary"></span></p>
+          </div>
+          <div class="results-controls">
+            <label class="sort-control">
+              <span>排序</span>
+              <select id="sortSelect" aria-label="排序方式"></select>
+            </label>
+            <button class="icon-btn" id="exportBtn" type="button">
+              <svg><use href="#i-download"></use></svg><span>导出 CSV</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="active-chips" id="activeChips" aria-live="polite"></div>
+
+        <div class="player-grid" id="playerGrid" aria-live="polite"></div>
+
+        <div class="table-shell hidden" id="tableShell">
+          <table class="player-table" id="playerTable">
+            <thead id="playerTableHead"></thead>
+            <tbody id="playerTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="empty-state hidden" id="emptyState">
+          <span class="empty-mark">∅</span>
+          <h3 id="emptyTitle">没有匹配的选手</h3>
+          <p id="emptyText">换一个关键词，或减少筛选条件试试。</p>
+          <button class="btn primary" id="emptyReset" type="button">重置全部筛选</button>
+        </div>
+
+        <nav class="pagination" id="pagination" aria-label="结果分页"></nav>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>CS PRO DB</strong>
+        <p>一个基于公开数据的 Counter-Strike 职业选手与教练资料库。仅供学习、研究和个人使用。</p>
+      </div>
+      <div class="footer-right">
+        <a href="https://www.hltv.org/players/archive/active" target="_blank" rel="noopener">HLTV.org <svg><use href="#i-external"></use></svg></a>
+        <a href="https://www.hltv.org/hall-of-fame" target="_blank" rel="noopener">Hall of Fame <svg><use href="#i-external"></use></svg></a>
+        <a href="https://public.tableau.com/app/profile/harry.richards4213/viz/PositionsDatabaseNER0cs/PositionsDatabaseNER0cs" target="_blank" rel="noopener">NER0 Positions Database <svg><use href="#i-external"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="player-drawer" id="playerDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-inner" id="drawerInner"></div>
+  </aside>
+
+  <dialog class="source-dialog" id="sourceDialog" aria-labelledby="sourceDialogTitle">
+    <div class="dialog-head">
+      <div>
+        <p class="section-kicker">METHODOLOGY &amp; SOURCES</p>
+        <h2 id="sourceDialogTitle">数据来源与口径</h2>
+      </div>
+      <button class="icon-btn square" id="sourceCloseBtn" type="button" aria-label="关闭数据来源">
+        <svg><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="dialog-body" id="sourceDialogBody"></div>
+  </dialog>
+
+  <dialog class="source-dialog install-dialog" id="installDialog" aria-labelledby="installDialogTitle">
+    <div class="dialog-head">
+      <div>
+        <p class="section-kicker">INSTALL &amp; OFFLINE</p>
+        <h2 id="installDialogTitle">安装 CS Pro DB</h2>
+      </div>
+      <button class="icon-btn square" id="installCloseBtn" type="button" aria-label="关闭安装说明">
+        <svg><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <p>CS Pro DB 是可安装的 PWA。安装后会以独立窗口运行，并在离线时继续使用已缓存的选手与教练数据。</p>
+      <div class="source-grid three">
+        <div class="source-card">
+          <b>Android</b>
+          <p>使用 Chrome 或 Edge 打开，点击右上角菜单，选择<b>安装应用</b>或<b>添加到主屏幕</b>。</p>
+        </div>
+        <div class="source-card">
+          <b>iPhone / iPad</b>
+          <p>使用 Safari 打开，点击<b>分享</b>，再选择<b>添加到主屏幕</b>。</p>
+        </div>
+        <div class="source-card">
+          <b>Windows / macOS</b>
+          <p>在 Edge 或 Chrome 地址栏右侧点击安装图标，或通过菜单<b>应用 → 安装此站点为应用</b>。</p>
+        </div>
+      </div>
+      <p class="install-warning">需要从 <code>https://</code> 或 <code>http://localhost</code> 打开；直接双击 <code>index.html</code>（<code>file://</code>）无法注册离线缓存或安装。</p>
+      <p>首次打开仍需联网加载应用数据。之后应用外壳、选手数据和已经看过的照片会保存在本机；尚未看过的照片在离线时会显示首字母占位。</p>
+      <p>在电脑上也可以先运行 <code>python scripts\serve_pwa.py</code>，然后访问 <code>http://localhost:8080/</code>。</p>
+    </div>
+  </dialog>
+
+  <script src="data/players.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
