@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-12-21T16:18:23+08:00",
+  "generatedAtLabel": "2026-12-21",
+  "roleLastUpdate": "2026-12-10",
+  "playerCount": 1252,
+  "coachCount": 292,
+  "counts": {
+    "players": 1252,
+    "activePlayers": 452,
+    "freeAgents": 40,
+    "retiredPlayers": 443,
+    "inactivePlayers": 317,
+    "activeArchive": 385,
+    "retiredArchive": 346,
+    "hallOfFamePlayers": 7,
+    "hallOfFameSupplement": 4,
+    "hallOfFameInductees": 7,
+    "eventSupplement": 517,
+    "eventParticipants": 1081,
+    "majorEventParticipants": 665,
+    "bigEventParticipants": 1052,
+    "coaches": 292,
+    "activeCoaches": 156,
+    "formerCoaches": 136,
+    "roleCovered": 98,
+    "roleMissing": 1154,
+    "majorWinners": 81,
+    "majorMvpPlayers": 21,
+    "top20Players": 99,
+    "coachMajorWinners": 11,
+    "teams": 2291,
+    "countries": 64,
+    "activeTeams": 172
+  },
+  "roleSource": {
+    "name": "NER0 Positions Database [@NER0cs]",
+    "author": "Harry 'NER0' Richards",
+    "url": "https://public.tableau.com/app/profile/harry.richards4213/viz/PositionsDatabaseNER0cs/PositionsDatabaseNER0cs",
+    "workbook": "PositionsDatabaseNER0cs",
+    "worksheet": "Roles",
+    "coverage": "NER0 Roles 工作表当前覆盖的选手；不是全部 HLTV 选手都有职责数据。"
+  },
+  "sources": {
+    "hltv": "https://www.hltv.org/players/archive/active",
+    "hltvRetired": "https://www.hltv.org/players/archive/retired",
+    "hltvPlayer": "https://www.hltv.org/player/{id}/x",
+    "hltvTeam": "https://www.hltv.org/team/{id}/x",
+    "hltvCoach": "https://www.hltv.org/coach/{id}/x",
+    "hltvHallOfFame": "https://www.hltv.org/hall-of-fame",
+    "hltvEventsMajors": "https://www.hltv.org/stats/players?startDate=2012-01-01&endDate=2026-12-21&matchType=Majors&minMapCount=0",
+    "hltvEventsBig": "https://www.hltv.org/stats/players?startDate=2012-01-01&endDate=2026-12-21&matchType=BigEvents&minMapCount=0"
+  },
+  "coverage": {
+    "players": "HLTV Active / Retired 选手档案，另以 HLTV Hall of Fame 和 HLTV Majors / Big events 统计作为补充",
+    "hallOfFame": "Hall of Fame 页面当前列出 7 位入选者；其中 4 位未进入 Active / Retired 列表，作为补充档案收录",
+    "eventSupplement": "HLTV Majors / Big events 统计筛选中至少有一张地图记录的选手共 1081 位；其中 517 位未进入 Active / Retired / Hall of Fame，作为金/银赛事补充档案收录",
+    "coaches": "从 HLTV 战队页现任教练与拥有教练档案的前选手入口发现的可关联教练档案；HLTV 没有公开的教练总目录",
+    "roles": "NER0 Roles 工作表覆盖 98 / 1252 位选手；其余选手标注为职责数据暂缺"
+  },
+  "notes": [
+    "选手主名单为 HLTV Active / Retired 两个档案列表，另以 HLTV Hall of Fame 和 HLTV Majors / Big events 统计作为补充；不是 sitemap 中全部历史/业余注册玩家。",
+    "Hall of Fame 补充选手没有现役队伍；选手页未标为退役的补充选手状态记为非现役，页面明确标注名人堂身份与入选年份。",
+    "金/银赛事补充按 HLTV 统计筛选 Majors + Big events（全部 CS:GO / CS2，时间 2012-01-01 至抓取日，minMapCount=0）判定；只要在任一筛选中至少有一张地图记录即满足条件。",
+    "Major 冠军取 HLTV Major achievements 中最终名次为 1st 的赛事；教练取教练页 Major 记录中名次为 1st 的赛事。",
+    "Major MVP 取选手 MVP 记录与 Major 出场记录按赛事 ID / 名称匹配的结果。",
+    "Top20 保存年份、名次与原文链接；一名选手可多次入选。",
+    "队伍归属来自 HLTV 战队页，国际队伍可能显示 Europe / Other 等。",
+    "教练收录范围由 HLTV 可发现入口决定，不保证包含所有历史上出现过的教练。",
+    "没有任何 NER0 职责数据的选手，其 CT/T、地图职责与 IGL 字段保持为空，不会用推测填充。"
+  ],
+  "warnings": []
+}

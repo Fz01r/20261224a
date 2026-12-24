@@ -1,0 +1,35 @@
+{
+  "id": "./",
+  "name": "CS Pro DB · Counter-Strike 选手与教练数据库",
+  "short_name": "CS Pro DB",
+  "description": "可搜索的 Counter-Strike 职业选手与教练数据库：HLTV 档案、Hall of Fame、Major / Big events 参赛、NER0 职责、Major 荣誉与 Top20。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070a0f",
+  "theme_color": "#070a0f",
+  "categories": ["sports", "reference", "utilities"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
