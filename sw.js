@@ -1,10 +1,12 @@
 /* CS Pro DB service worker.
  * - App shell + player data are available offline.
  * - Portraits and flags are cached lazily after their first request.
- * - HTML, JS, CSS and data use network-first/stale-while-revalidate so an
- *   online update is picked up without reinstalling the PWA.
+ * - HTML is network-first; the player data file is network-first with a
+ *   no-store request so a data refresh shows up on the next online load.
+ * - Other JS/CSS uses stale-while-revalidate so an update is picked up
+ *   without reinstalling the PWA.
  */
-const CORE_CACHE = 'cs-pro-db-core-v1';
+const CORE_CACHE = 'cs-pro-db-core-v2';
 const IMAGE_CACHE = 'cs-pro-db-images-v1';
 const INDEX_URL = './index.html';
 
@@ -56,6 +58,11 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  if (url.pathname.endsWith('/data/players.js')) {
+    event.respondWith(networkFirstData(request));
+    return;
+  }
+
   event.respondWith(staleWhileRevalidate(event, request));
 });
 
@@ -88,6 +95,25 @@ async function staleWhileRevalidate(event, request) {
   }).catch(() => null);
   event.waitUntil(network);
   return cached || (await network) || Response.error();
+}
+
+async function networkFirstData(request) {
+  const cache = await caches.open(CORE_CACHE);
+  try {
+    const response = await fetch(new Request(request, { cache: 'no-store' }));
+    if (response && response.ok) {
+      try {
+        await cache.put(request, response.clone());
+      } catch {
+        // Serving fresh data is more important than an offline copy.
+      }
+    }
+    return response;
+  } catch {
+    const cached = await cache.match(request);
+    if (cached) return cached;
+    return Response.error();
+  }
 }
 
 async function cacheFirstImage(request) {
